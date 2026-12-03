@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="likesweep.svg" width="128" height="128" alt="LikeSweep Logo">
+</p>
+
 # 🧹 LikeSweep
 
 <p align="center">
