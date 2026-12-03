@@ -1,0 +1,63 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="128"
+     height="128"
+     viewBox="0 0 512 512">
+
+  <defs>
+    <linearGradient id="instagram" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FEDA75"/>
+      <stop offset="30%" stop-color="#FA7E1E"/>
+      <stop offset="60%" stop-color="#D62976"/>
+      <stop offset="82%" stop-color="#962FBF"/>
+      <stop offset="100%" stop-color="#4F5BD5"/>
+    </linearGradient>
+
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE8F3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Instagram gradient background -->
+  <rect width="512" height="512" rx="116" fill="url(#instagram)"/>
+
+  <!-- Sparkle -->
+  <circle cx="400" cy="112" r="9" fill="#FFFFFF" opacity=".8"/>
+  <path d="M400 77v-18 M400 153v-18 M365 112h-18 M453 112h-18"
+        stroke="#FFFFFF"
+        stroke-width="7"
+        stroke-linecap="round"
+        opacity=".8"/>
+
+  <!-- Heart -->
+  <path d="M256 360
+    C230 335 143 275 143 206
+    C143 153 208 128 256 183
+    C304 128 369 153 369 206
+    C369 275 282 335 256 360Z"
+    fill="url(#shine)"/>
+
+  <!-- Sweeping motion -->
+  <path d="M112 384
+    C180 418 292 418 390 365"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="15"
+    stroke-linecap="round"/>
+
+  <!-- Arrow -->
+  <path d="M365 346 L398 361 L374 390"
+        fill="none"
+        stroke="#FFFFFF"
+        stroke-width="12"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Small sparkle -->
+  <path d="M119 127 L128 148 L149 157 L128 166 L119 187
+    L110 166 L89 157 L110 148Z"
+    fill="#FFFFFF"
+    opacity=".95"/>
+
+</svg>
